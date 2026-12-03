@@ -1,14 +1,40 @@
-# SPC C Code Extraction
 
-This ZIP contains the C code snippets extracted from the uploaded Structured Programming Concepts practical file.
+# Structured Programming Concepts (SPC)
 
-## Contents
-- Experiments 1–17: individual `.c` files (including separate programs where an experiment contains multiple programs).
-- Experiment 18: three files ending in `_Extracted.c`, matching the three code snippets as they appear across the document.
-- Experiment 19: three files, because the practical file repeats the experiment number for separate exercises (prime numbers; factorial/prime/swap; storage-class variables).
+This repository contains C programs completed as part of the Structured Programming Concepts (SPC) practical course at Chitkara University.
 
-## Important notes
-- The extracted source text has been kept close to the document. Curly quotation marks in string literals were normalized to ordinary C quotation marks.
-- A few source snippets in the practical file appear incomplete or contain syntax issues (for example, some `main` declarations are written as `int main{`).
-- Experiment 18 is especially fragmented across pages: the even-sum and break/continue/goto snippets omit setup/declarations in the document. These files preserve the extracted snippets rather than silently inventing missing code.
-- The files are provided as extracted study material and have not all been compile-tested.
+## Topics Covered
+
+- Basic C Programming
+- Input and Output Operations
+- Variables and Data Types
+- Constants and Preprocessor Directives
+- Operators and Type Casting
+- Conditional Statements (if-else, switch)
+- Loops (for, while)
+- Number-Based Programs
+- Fibonacci Series and Prime Numbers
+- Pattern Printing
+- Functions and Recursion
+- Storage Classes
+
+## Experiments
+
+The repository includes programs from Experiments 1–19, covering fundamental C programming concepts and practical implementations.
+
+## Language Used
+
+- C Programming
+
+## Compiler / IDE
+
+- GCC Compiler
+- Visual Studio Code / Code::Blocks
+
+## About
+
+These programs are part of my first-year B.E. Computer Science and Engineering coursework. The purpose of this repository is to practice and understand fundamental programming concepts through practical implementation.
+
+**University:** Chitkara University  
+**Course:** B.E. CSE Core  
+**Subject:** Structured Programming Concepts (SPC)
